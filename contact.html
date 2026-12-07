@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JC Personal WEBSITE Contact Page</title>
+
+        <style>
+            body {
+                background-color: black;
+                color: white;
+                margin: 0;
+            }
+
+            nav {
+                background-color: #202020;
+                padding: 20px;
+            }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin-right: 20px;
+            }
+
+            .menu {
+                float: right;
+            }
+
+            h1 {
+                text-align: center;
+                font-size: 50px;
+            }
+
+            h2 {
+                font-size: 30px;
+            }
+
+            p {
+                font-size: 18px;
+            }
+
+            .welcome {
+                text-align: center;
+            }
+
+            .contact {
+                background-color: #202020;
+                margin: 50px;
+                padding: 30px;
+            }
+
+            .message {
+                background-color: #202020;
+                margin: 50px;
+                padding: 30px;
+            }
+
+            .contact a {
+                color: white;
+            }
+
+            input {
+                width: 300px;
+                padding: 10px;
+                margin-bottom: 15px;
+            }
+
+            textarea {
+                width: 300px;
+                height: 100px;
+                padding: 10px;
+            }
+
+            button {
+                background-color: #444444;
+                color: white;
+                padding: 10px;
+                border: none;
+            }
+
+            button:hover {
+                background-color: gray;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Bar on the top -->
+        <nav>
+            <a href="personalWEB.html">JC Personal WEBSITE</a>
+
+            <div class="menu">
+                <a href="personalWEB.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+ 
+        <div class="welcome">
+            <h1>CONTACT ME</h1>
+            <p>Feel free to reach out to me!</p>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact">
+            <h2>Contact Information</h2>
+
+            <p>Email:
+                <a>chiahan@arizona.edu</a>
+            </p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="message">
+            <h2>Send Me a Message</h2>
+
+            <form>
+                <label>Name:</label><br>
+                <input type="text" name="name" required><br>
+
+                <label>Email:</label><br>
+                <input type="email" name="email" required><br>
+
+                <label>Message:</label><br>
+                <textarea name="message" required></textarea><br><br>
+
+                <button type="button" onclick="sendMessage()">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+        <script>
+            function sendMessage() {
+                alert("This contact form is not connected yet.");
+            }
+        </script>
+
+    </body>
+</html>
